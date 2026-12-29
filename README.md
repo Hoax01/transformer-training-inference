@@ -1,6 +1,6 @@
 # Transformer Training and Inference
 
-A PyTorch implementation of a small decoder-only Transformer for CS 5326 Advanced Generative AI and Agents.
+A PyTorch implementation of a small decoder-only Transformer.
 
 ## Implementation
 
@@ -16,7 +16,8 @@ The training report records a 10,000-update run with validation loss of 1.646 at
 ## Project layout
 
 - `src/` contains the model, training and generation code.
-- `tests/adapters.py` contains the assignment adapter.
+- `tests/adapters.py` contains the training interface adapter.
 - `final_model.pt` is the exported model checkpoint.
 
-The source and checkpoint are included as submitted. Training requires PyTorch and the token data described by the training script.
+The source and exported checkpoint are included. Training requires PyTorch and the token data described by the training script.
+
